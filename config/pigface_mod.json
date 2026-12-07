@@ -1,0 +1,7 @@
+{
+  "package": "pigface-mod",
+  "target": "PIGFACE",
+  "version": "v1.2.5",
+  "arch": "x86_64",
+  "salt": "bfdcf2"
+}
